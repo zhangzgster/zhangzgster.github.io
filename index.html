@@ -1,143 +1,63 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Nick小站</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link rel="icon" href="/assets/img/avatar.svg" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="assets/css/style.css" />
-  </head>
-  <body>
-    <header class="site-header">
-      <div class="topbar">
-        <a class="logo" href="/">
-          <!-- <span class="dot"></span> -->
-          <span>Nick小站</span>
-        </a>
-        <nav class="nav-links">
-          <a class="active" href="/">首页</a>
-          <!-- <a href="/imm.html">加拿大移民</a> -->
-          <a href="/coding.html">编程</a>
-          <a href="/ai.html">AI</a>
-          <a href="/culture.html">人文</a>
-          <a href="/about.html">关于</a>
-        </nav>
-        <button class="menu-toggle" aria-label="展开菜单">菜单</button>
-      </div>
-    </header>
-
-    <div class="content-wrapper">
-      <main class="main">
-        <section>
-          <h2 class="section-title">最新文章</h2>
-          <!-- <p class="section-desc">
-          记录近期发布的内容，与原站一样保持卡片流的阅读体验。
-        </p> -->
-          <div class="post-list">
-            <article class="card">
-              <h3><a href="#">大型前端项目的状态管理实践</a></h3>
-              <div class="meta">2024-05-12 · 前端 · 架构</div>
-              <p>
-                总结在多团队协同中落地状态管理的约束、组件化分层和调试工具链。
-              </p>
-              <div class="tags">
-                <span class="tag">React</span>
-                <span class="tag">工程化</span>
-              </div>
-            </article>
-            <article class="card">
-              <h3><a href="#">构建顺滑的博客体验</a></h3>
-              <div class="meta">2024-04-26 · 设计 · 体验</div>
-              <p>对比原站点的配色、留白和排版，重新设计自己的内容框架。</p>
-              <div class="tags">
-                <span class="tag">UI</span>
-                <span class="tag">CSS</span>
-              </div>
-            </article>
-            <article class="card">
-              <h3><a href="#">Rust 工具链入门笔记</a></h3>
-              <div class="meta">2024-04-02 · 工具 · 语言</div>
-              <p>从零配置到发布 crate，覆盖 rustup、cargo、测试与文档。</p>
-              <div class="tags">
-                <span class="tag">Rust</span>
-                <span class="tag">CLI</span>
-              </div>
-            </article>
-            <article class="card">
-              <h3><a href="#">2023 年度复盘：目标、产品与成长</a></h3>
-              <div class="meta">2024-01-10 · 随笔</div>
-              <p>复盘年度目标的达成度、最有收获的项目以及下一步的计划。</p>
-              <div class="tags">
-                <span class="tag">思考</span>
-                <span class="tag">复盘</span>
-              </div>
-            </article>
-          </div>
-        </section>
-
-        <!-- <section>
-        <h2 class="section-title">精选专题</h2>
-        <p class="section-desc">和原站一样，按专题整理高价值的文章串。</p>
-        <div class="grid-two">
-          <div class="highlight">
-            <div class="badge">🚀 前端工程化</div>
-            <p>围绕 CI/CD、脚手架、质量保障工具链，沉淀最佳实践。</p>
-            <ul class="list">
-              <li><strong>Monorepo 组件化设计</strong><span> - 架构</span></li>
-              <li><strong>Storybook 与设计系统</strong><span> - 体验</span></li>
-              <li><strong>可观察性与前端监控</strong><span> - 质量</span></li>
-            </ul>
-          </div>
-          <div class="highlight">
-            <div class="badge">🧭 全栈随想</div>
-            <p>记录服务端、数据库、云原生的踩坑与思路，保持 T 型技能。</p>
-            <ul class="list">
-              <li><strong>Serverless 工作流</strong><span> - 实践</span></li>
-              <li><strong>自动化部署的灰度方案</strong><span> - 经验</span></li>
-              <li><strong>数据建模与指标体系</strong><span> - 方法</span></li>
-            </ul>
-          </div>
-        </div>
-      </section> -->
-
-        <p class="blank"></p>
-
-        <section>
-          <h2 class="section-title">欢迎交流</h2>
-          <!-- <p class="section-desc">欢迎互访交流。</p> -->
-          <div class="social">
-            <a href="mailto:zhangzgster@gmail.com"
-              >Email: zhangzgster@gmail.com</a
-            >
-          </div>
-        </section>
-      </main>
-
-      <aside class="sidebar">
-        <div class="recent-posts">
-          <h3>最近发布</h3>
-          <ul class="posts-list">
-            <li><a href="#">大型前端项目的状态管理实践</a></li>
-            <li><a href="#">构建顺滑的博客体验</a></li>
-            <li><a href="#">Rust 工具链入门笔记</a></li>
-            <li><a href="#">动画与微交互设计</a></li>
-            <li><a href="#">Node.js GraphQL 服务实践</a></li>
-          </ul>
-        </div>
-      </aside>
-    </div>
-
-    <footer class="footer">
-      <div>©2025 zhangzgster@gmail.com</div>
-    </footer>
-
-    <div class="back-to-top" aria-label="返回顶部">↑</div>
-    <script src="assets/js/main.js"></script>
-  </body>
-</html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nick 小站｜Android 应用、加拿大移民与视频频道</title>
+<meta name="description" content="浏览 Nick 开发的 Android 工具，前往 Google Play 下载，查看加拿大移民填表工具介绍和视频频道。">
+<link rel="stylesheet" href="assets/home.css">
+<link rel="icon" href="assets/n.svg">
+</head>
+<body id="top">
+<header><div class="wrap bar">
+<a class="brand" href="#top"><img src="assets/n.svg" alt="" width="37" height="37">Nick 小站</a>
+<nav aria-label="首页导航"><a href="#apps">我的应用</a><a href="#canada">加拿大移民</a><a href="#videos">视频频道</a></nav>
+<a class="play-link" href="https://play.google.com/store/apps/developer?id=youyou_dev" target="_blank" rel="noopener noreferrer">Google Play ↗</a>
+</div></header>
+<main class="wrap">
+<div class="hero">
+<h1>你好，我是 <strong>Nick</strong></h1>
+<p>我开发 Android 应用，也在这里分享<br>加拿大移民填表工具和我的视频作品。</p>
+<a class="primary" href="#apps">浏览我的应用 <span aria-hidden="true">↓</span></a>
+</div>
+<section id="apps">
+<div class="title"><h2>我的 Android 应用</h2></div>
+<div class="grid">
+<a class="app" href="https://play.google.com/store/apps/details?id=net.youyoustudio.findthief" target="_blank" rel="noopener noreferrer">
+<div class="identity"><img src="assets/apps/findthief.png" width="58" height="58" alt=""><div><h3>谁在用我的 Wi-Fi</h3><small>Who use the wifi</small></div></div>
+<p>查看当前 Wi-Fi 下的联网设备，找出不认识的手机或电脑。</p>
+<div class="store"><svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true"><path fill="#4185f4" d="M0 0v18l9-9z"/><path fill="#34a853" d="M0 0l11 6-3 3z"/><path fill="#ea4335" d="M0 18l11-6-3-3z"/><path fill="#fbbc04" d="M8 9l3-3 5 3-5 3z"/></svg>Google Play <span aria-hidden="true">↗</span></div></a>
+<a class="app" href="https://play.google.com/store/apps/details?id=net.youyoudev.wifiassistant" target="_blank" rel="noopener noreferrer">
+<div class="identity"><img src="assets/apps/wifiassistant.png" width="58" height="58" alt=""><div><h3>移动 Wi-Fi 热点</h3><small>Mobile WiFi Hotspot</small></div></div>
+<p>通过桌面小组件或通知栏快速管理热点，给其他设备共享网络。</p>
+<div class="store"><svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true"><path fill="#4185f4" d="M0 0v18l9-9z"/><path fill="#34a853" d="M0 0l11 6-3 3z"/><path fill="#ea4335" d="M0 18l11-6-3-3z"/><path fill="#fbbc04" d="M8 9l3-3 5 3-5 3z"/></svg>Google Play <span aria-hidden="true">↗</span></div></a>
+<a class="app" href="https://play.google.com/store/apps/details?id=net.youyoudev.qrgenerator" target="_blank" rel="noopener noreferrer">
+<div class="identity"><img src="assets/apps/qrgenerator.png" width="58" height="58" alt=""><div><h3>二维码生成器</h3><small>QR Code Generator</small></div></div>
+<p>把网址或文字生成二维码，保存到手机，方便当面扫码分享。</p>
+<div class="store"><svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true"><path fill="#4185f4" d="M0 0v18l9-9z"/><path fill="#34a853" d="M0 0l11 6-3 3z"/><path fill="#ea4335" d="M0 18l11-6-3-3z"/><path fill="#fbbc04" d="M8 9l3-3 5 3-5 3z"/></svg>Google Play <span aria-hidden="true">↗</span></div></a>
+<a class="app" href="https://play.google.com/store/apps/details?id=net.youyoudev.alarm" target="_blank" rel="noopener noreferrer">
+<div class="identity"><img src="assets/apps/alarm.png" width="58" height="58" alt=""><div><h3>随身警报器</h3><small>Self-Defence Sound</small></div></div>
+<p>需要引起周围人注意时，打开应用就能播放警报声。</p>
+<div class="store"><svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true"><path fill="#4185f4" d="M0 0v18l9-9z"/><path fill="#34a853" d="M0 0l11 6-3 3z"/><path fill="#ea4335" d="M0 18l11-6-3-3z"/><path fill="#fbbc04" d="M8 9l3-3 5 3-5 3z"/></svg>Google Play <span aria-hidden="true">↗</span></div></a>
+<a class="app" href="https://play.google.com/store/apps/details?id=net.youyoudev.torch" target="_blank" rel="noopener noreferrer">
+<div class="identity"><img src="assets/apps/torch.png" width="58" height="58" alt=""><div><h3>LED 手电筒</h3><small>LED Torch</small></div></div>
+<p>用手机闪光灯照明，方便在暗处找钥匙、看清脚下的路。</p>
+<div class="store"><svg width="15" height="17" viewBox="0 0 16 18" aria-hidden="true"><path fill="#4185f4" d="M0 0v18l9-9z"/><path fill="#34a853" d="M0 0l11 6-3 3z"/><path fill="#ea4335" d="M0 18l11-6-3-3z"/><path fill="#fbbc04" d="M8 9l3-3 5 3-5 3z"/></svg>Google Play <span aria-hidden="true">↗</span></div></a>
+<a class="all" href="https://play.google.com/store/apps/developer?id=youyou_dev" target="_blank" rel="noopener noreferrer"><svg width="56" height="38" viewBox="0 0 56 38" aria-hidden="true"><path fill="currentColor" d="M1 36a27 27 0 0 1 54 0Z"/><path d="M14 15L7 3M42 15L49 3" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><g fill="white"><circle cx="16" cy="25" r="2.6"/><circle cx="40" cy="25" r="2.6"/></g></svg><h3>全部应用 <span aria-hidden="true">↗</span></h3><small>youyou_dev · Google Play</small></a>
+</div></section>
+<section id="canada">
+<div class="title"><h2>加拿大移民业务</h2></div>
+<div class="contact"><div><svg viewBox="0 0 100 100" width="48" height="48" aria-hidden="true"><path fill="#e44639" d="M50 1L59 20L69 15L65 44L79 30L82 38L98 34L92 52L99 56L72 77L75 85L52 81L53 99H47L48 81L25 85L28 77L1 56L8 52L2 34L18 38L21 30L35 44L31 15L41 20Z"/></svg><h3>移民表格自动化填充工具</h3><p>通过小红书视频了解如何减少申请表中重复填写的内容。</p></div>
+<div class="demo"><b>▶　小红书视频</b><small>视频待发布</small></div></div></section>
+<section id="videos"><div class="title"><h2>我的视频频道</h2></div>
+<div class="channels">
+<a href="https://www.youtube.com/@herryy23" target="_blank" rel="noopener noreferrer"><svg width="29" height="21" viewBox="0 0 29 21" aria-hidden="true"><rect width="29" height="21" rx="6" fill="#f21d23"/><path d="M12 6v9l8-4.5z" fill="white"/></svg><div>YouTube<small>@herryy23</small></div><span aria-hidden="true">↗</span></a>
+<a href="https://www.youtube.com/@zhigangzhang2835" target="_blank" rel="noopener noreferrer"><svg width="29" height="21" viewBox="0 0 29 21" aria-hidden="true"><rect width="29" height="21" rx="6" fill="#f21d23"/><path d="M12 6v9l8-4.5z" fill="white"/></svg><div>YouTube<small>@zhigangzhang2835</small></div><span aria-hidden="true">↗</span></a>
+<div class="pending">小红书<small>待补充</small></div>
+<div class="pending">微信视频号<small>待补充</small></div>
+<div class="pending">Instagram<small>待补充</small></div>
+<div class="pending">TikTok<small>待补充</small></div>
+</div></section>
+</main>
+<footer class="wrap"><span>© Nick 小站</span><a href="#top">返回顶部 ↑</a></footer>
+</body></html>

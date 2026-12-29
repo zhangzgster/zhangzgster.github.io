@@ -1,0 +1,74 @@
+*{box-sizing:border-box}
+:root{--blue:#155ad8;--ink:#102542;--line:#dfe6ef;--muted:#52647c;scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;color:var(--ink);font:16px/1.6 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover,.title a,.store,strong{color:var(--blue)}
+a:focus-visible{outline:3px solid #f68a32;outline-offset:3px}
+.wrap{width:min(1136px,91%);margin:auto}
+.bar,.brand,nav,.play-link,.title,.identity,.store,footer,.channels>*,.demo,.primary{display:flex;align-items:center}
+.bar,.title,footer,.demo,.pending{justify-content:space-between}
+.bar{height:84px}
+.brand{font-size:22px;font-weight:750;gap:11px}
+nav{gap:40px;font-weight:600;font-size:15px}
+.play-link,.primary{font-size:15px;font-weight:bold;gap:9px;border-radius:12px}
+.play-link{border:1px solid var(--line);padding:8px 16px}
+.hero{background:linear-gradient(90deg,#eaf4ff 0%,#eaf4ff 36%,#eaf4ff00 61%),url(lake.svg) right center/auto 100% no-repeat,#eaf4ff;padding:53px 5%;border-radius:26px}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(40px,4.4vw,58px);line-height:1.25;letter-spacing:-.04em}
+.hero p{margin:17px 0 26px;font-size:18px;color:#334e6d;line-height:1.8}
+.primary{width:fit-content;background:var(--blue);color:white;padding:11px 21px;gap:17px;box-shadow:0 5px 12px #155ad822}
+.primary span{font-size:21px;line-height:1}
+.primary:hover{color:white;background:#1147ad}
+.title{margin:48px 0 21px;gap:10px;flex-wrap:wrap}
+h2{font-size:28px;letter-spacing:-.03em}
+.title a,.store{font-size:14px;font-weight:600}
+.title a:hover{text-decoration:underline}
+.grid,.channels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.grid>a,.channels>*,.contact{border:1px solid var(--line);border-radius:19px;padding:24px}
+.grid>a{display:flex;flex-direction:column;box-shadow:0 4px 16px #1b467006}
+.grid>a,.channels a{transition:.18s}
+.grid>a:hover,.channels a:hover{border-color:#90b8ff;transform:translateY(-3px);box-shadow:0 9px 20px #163a7411}
+.identity{gap:15px}
+.identity img{border-radius:14px}
+h3{font-size:19px}
+small{display:block;font-weight:400;color:var(--muted);font-size:14px}
+.app p,.contact p{color:var(--muted);font-size:15px;margin:16px 0 20px;line-height:1.75}
+.store{gap:8px;margin-top:auto}
+.store span,.channels a span{margin-left:auto;font-size:20px;line-height:1}
+.grid .all{align-items:center;justify-content:center;background:#f1f7ff;color:var(--blue);border-color:#dceaff}
+.all h3{margin:12px 0 3px}
+.contact{background:#fff7f3;border-color:#f7e5d9;display:grid;grid-template-columns:1fr auto;align-items:center;padding:28px 4%}
+.contact p{margin:4px 0 0}
+.demo{gap:18px;background:white;padding:16px 20px;border:1px solid #f7e5d9;border-radius:14px;color:#b92724}
+
+.pending small{font-size:14px;color:#637084}
+.channels{grid-template-columns:repeat(4,1fr)}
+.channels>*{font-weight:bold;gap:15px}
+.channels a{grid-column:span 2}
+.channels .pending{padding:16px 21px;background:#f8fafc;font-size:15px}
+footer.wrap{border-top:1px solid var(--line);margin-top:58px;padding:26px 0;color:var(--muted);font-size:14px;gap:14px;flex-wrap:wrap}
+@media(max-width:1000px){
+.grid,.channels{grid-template-columns:repeat(2,1fr)}
+.channels a{grid-column:auto}
+.hero{background:linear-gradient(90deg,#eaf4ff 39%,#eaf4ff00 68%),url(lake.svg) 62% center/auto 100% no-repeat,#eaf4ff}
+nav{gap:22px}
+}
+@media(max-width:730px){
+.play-link{font-size:13px;padding:7px 10px}.bar{height:auto;padding:16px 0;flex-wrap:wrap;gap:16px}
+nav{order:3;width:100%;justify-content:space-around;font-size:14px}
+.hero{padding:29px 6% 0;background:linear-gradient(#eaf4ff 44%,transparent 69%),url(lake.svg) 76% bottom/auto 54% no-repeat,#eaf4ff;height:420px;border-radius:19px}
+h1{font-size:min(10vw,40px)}.hero p{font-size:15px;margin:10px 0 15px}
+.primary{padding:9px 15px;font-size:14px}
+.title{margin:32px 0 15px}
+.title a{font-size:12px}
+h2{font-size:21px}
+.grid,.contact{grid-template-columns:1fr}
+.grid,.channels{gap:12px}
+.grid>a,.channels>*,.contact{padding:19px}
+.contact{gap:11px}
+.channels a{grid-column:span 2}
+.channels .pending{display:block;padding:13px}
+.app p{margin:11px 0 14px}
+footer.wrap{margin-top:35px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.grid>a,.channels a{transition:none}}
