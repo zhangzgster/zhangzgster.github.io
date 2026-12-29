@@ -72,3 +72,17 @@ h2{font-size:21px}
 footer.wrap{margin-top:35px;font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.grid>a,.channels a{transition:none}}
+.actions,.language{display:flex;align-items:center;gap:12px}
+.language{gap:7px;padding:9px 14px;border-radius:12px;background:#edf4ff;color:#1451be;font-size:15px;font-weight:bold}
+.language:hover{background:#dbe9ff}
+:lang(en).hero p{max-width:40%;line-height:1.55}
+.contact{column-gap:24px}
+@media(max-width:950px){.actions .play-link{display:none}nav{gap:15px}.demo{flex-direction:column;gap:4px}}
+@media(max-width:730px){
+  :lang(en).hero p{max-width:380px}
+  .demo{flex-direction:row;flex-wrap:wrap}
+  .brand{font-size:19px;gap:7px}
+  .pending{overflow-wrap:anywhere}
+  .hero{background-size:auto, max(100%,510px) auto}
+}
+@media(max-width:380px){.demo{flex-direction:column}.channels .pending{font-size:13px;padding:12px}}
