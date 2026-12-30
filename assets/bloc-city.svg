@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 220">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#160f49"/><stop offset=".65" stop-color="#8336b0"/><stop offset="1" stop-color="#ff739a"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffe589"/><stop offset="1" stop-color="#ff488f"/></linearGradient>
+<pattern id="windows" width="18" height="24" patternUnits="userSpaceOnUse"><path fill="#323281" d="M0 0h18v24H0z"/><path fill="#6969d4" d="M4 3h9v4H4z"/><path fill="#fe87eb" d="M4 14h6v4H4z"/></pattern>
+<pattern id="floor" width="44" height="44" patternUnits="userSpaceOnUse"><path fill="#171452" stroke="#5456ae" d="M0 0h44v44H0z"/><path fill="#292875" d="M4 4h36L4 40Z"/></pattern>
+<path id="spike" d="M0 175l18-40 18 40Z" fill="#ff4085" stroke="#ffe2fa" stroke-width="3"/>
+<g id="coin"><circle r="12" fill="#ff9b21" stroke="#fff295" stroke-width="3"/><path stroke="#fff59c" stroke-width="5" d="M0-6V6"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h600v220H0z"/>
+<circle fill="url(#sun)" cx="428" cy="110" r="79"/>
+<path stroke="#91399f" stroke-width="5" d="M346 90h165m-165 14h165m-165 14h165"/>
+<path fill="#fff" d="M152 24h3v3h-3zM270 38h4v4h-4zM525 31h3v3h-3zM370 11l2 7 7 2-7 2-2 7-2-7-7-2 7-2zM129 64l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>
+<path fill="#472585" d="M0 171V88h141v23h32V70h33v53h62V92h48v30h38v-13h45v18h42V76h32v60h127v44z"/>
+<path fill="url(#windows)" d="M37 176V66h35V33h37v143zm94 0v-60h45v60zm268 0v-64h36v64zm82 0V64h24V40h36v136z"/>
+<path fill="#18134b" d="M0 175V53h58v68h30V91h34v59h77v25zm437 0v-77h30v41h60V83h43V50h30v125z"/>
+<path fill="none" stroke="#5efcef" stroke-width="4" d="M64 121V51h-6m46 45h15v38m412-45h34v38"/>
+<path fill="none" stroke="#53fff0" stroke-width="6" stroke-dasharray="10 7" d="M134 167Q193 86 246 80"/>
+<g transform="translate(265 80) rotate(25)" stroke="#110d37" stroke-width="5"><rect x="-28" y="-28" width="56" height="56" rx="7" fill="#50ffe4"/><path fill="#159faf" d="M-19 17h38v6h-38z"/><path stroke-width="8" d="M-9-12V1M13-12V1"/><path fill="none" d="M-6 8H9l5-5"/></g>
+<use href="#coin" x="322" y="56"/><use href="#coin" x="360" y="64"/><use href="#coin" x="395" y="81"/>
+<use href="#spike" x="245"/><use href="#spike" x="283"/><use href="#spike" x="321"/>
+<path fill="url(#floor)" stroke="#45f7ed" stroke-width="5" d="M-5 176h445v-39h80v39h90v50H-5z"/>
+</svg>

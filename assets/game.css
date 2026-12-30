@@ -1,0 +1,16 @@
+.game-card{display:flex;align-items:center;gap:clamp(20px,3vw,42px);margin-top:22px;border-radius:22px;overflow:hidden;background:#141039;color:white;padding-right:4%;isolation:isolate}
+.game-card:hover{color:white;background:#20194e}
+.game-card img{width:40%;object-fit:cover;align-self:stretch;min-height:170px;mask-image:linear-gradient(90deg,#000 88%,transparent)}
+.game-copy{flex:1;padding:22px 0}
+.game-copy small{color:#66ffe5;font-size:12px;font-weight:700;letter-spacing:.13em}
+.game-copy h2{margin:3px 0 7px;font:800 34px/1.1 Arial,sans-serif;letter-spacing:-.035em;color:white}
+.game-copy p{font-size:15px;color:#e1dffa;line-height:1.55}
+.game-play{white-space:nowrap;background:#66ffe5;color:#100d37;font-weight:750;border-radius:12px;padding:12px 21px}
+.game-card:hover .game-play{background:#a3fff0}
+@media(max-width:730px){
+  .game-card{display:grid;grid-template-columns:1fr auto;gap:0 10px;padding:0 18px 18px;border-radius:18px}
+  .game-card img{grid-column:1/-1;width:calc(100% + 36px);margin:0 -18px 15px;min-height:0;mask-image:none}
+  .game-copy{padding:0}.game-copy h2{font-size:27px}.game-copy p{font-size:14px}
+  .game-play{padding:10px 13px;font-size:14px}
+  .bar nav{font-size:13px;gap:5px}
+}
