@@ -36,7 +36,9 @@ small{display:block;font-weight:400;color:var(--muted);font-size:14px}
 .store{gap:8px;margin-top:auto}
 .store span,.channels a span{margin-left:auto;font-size:20px;line-height:1}
 .grid .all{align-items:center;justify-content:center;background:#f1f7ff;color:var(--blue);border-color:#dceaff}
-.all h3{margin:12px 0 3px}
+.grid .all{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:6px 14px;padding:16px}
+.all svg{width:32px;height:24px}
+.all h3{margin:0}
 .contact{background:#fff7f3;border-color:#f7e5d9;display:grid;grid-template-columns:1fr auto;align-items:center;padding:28px 4%}
 .contact p{margin:4px 0 0}
 .demo{gap:18px;background:white;padding:16px 20px;border:1px solid #f7e5d9;border-radius:14px;color:#b92724}
