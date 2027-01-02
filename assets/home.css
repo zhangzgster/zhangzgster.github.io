@@ -27,7 +27,7 @@ h2{font-size:28px;letter-spacing:-.03em}
 .grid>a,.channels>*,.contact{border:1px solid var(--line);border-radius:19px;padding:24px}
 .grid>a{display:flex;flex-direction:column;box-shadow:0 4px 16px #1b467006}
 .grid>a,.channels a{transition:.18s}
-.grid>a:hover,.channels a:hover{border-color:#90b8ff;transform:translateY(-3px);box-shadow:0 9px 20px #163a7411}
+.grid>a:hover,.channels>a:hover{border-color:#90b8ff;transform:translateY(-3px);box-shadow:0 9px 20px #163a7411}
 .identity{gap:15px}
 .identity img{border-radius:14px}
 h3{font-size:19px}
@@ -46,7 +46,10 @@ small{display:block;font-weight:400;color:var(--muted);font-size:14px}
 .pending small{font-size:14px;color:#637084}
 .channels{grid-template-columns:repeat(4,1fr)}
 .channels>*{font-weight:bold;gap:15px}
-.channels a{grid-column:span 2}
+.channels .youtube{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;padding:14px 20px}
+.yt-brand,.youtube a{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.youtube a{border-left:1px solid var(--line);color:var(--blue);font-size:15px;font-weight:500}
+.youtube a:hover{background:#edf4ff;text-decoration:underline}
 .channels .wechat,.channels :is(.rednote,.instagram,.tiktok){grid-column:auto;gap:10px;padding:10px 14px;background:#f8fafc;font-size:15px}
 .wechat img,.rednote img{border-radius:8px;flex:none}
 .channels :is(.rednote,.instagram,.tiktok) span{font-size:14px;color:var(--blue)}
@@ -58,7 +61,6 @@ footer .email{display:inline-flex;align-items:center;gap:9px;font-size:14px;padd
 footer.wrap{border-top:1px solid var(--line);margin-top:58px;padding:26px 0;color:var(--muted);font-size:14px;gap:14px;flex-wrap:wrap}
 @media(max-width:1000px){
 .grid,.channels{grid-template-columns:repeat(2,1fr)}
-.channels a{grid-column:auto}
 .hero{background:linear-gradient(90deg,#eaf4ff 39%,#eaf4ff00 68%),url(lake.svg) 62% center/auto 100% no-repeat,#eaf4ff}
 nav{gap:22px}
 }
@@ -75,7 +77,9 @@ h2{font-size:21px}
 .grid,.channels{gap:12px}
 .grid>a,.channels>*,.contact{padding:19px}
 .contact{gap:11px}
-.channels a{grid-column:span 2}
+.channels .youtube{grid-template-columns:1fr;padding:8px 14px}
+.yt-brand,.youtube a{padding:12px 2px}
+.youtube a{border-left:none;border-top:1px solid var(--line)}
 .channels .pending{display:block;padding:13px}
 .app p{margin:11px 0 14px}
 footer.wrap{margin-top:35px;font-size:12px}
