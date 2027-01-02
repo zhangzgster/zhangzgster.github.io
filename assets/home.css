@@ -47,11 +47,11 @@ small{display:block;font-weight:400;color:var(--muted);font-size:14px}
 .channels{grid-template-columns:repeat(4,1fr)}
 .channels>*{font-weight:bold;gap:15px}
 .channels a{grid-column:span 2}
-.channels .wechat,.channels .rednote{grid-column:auto;gap:10px;padding:10px 14px;background:#f8fafc;font-size:15px}
+.channels .wechat,.channels :is(.rednote,.instagram){grid-column:auto;gap:10px;padding:10px 14px;background:#f8fafc;font-size:15px}
 .wechat img,.rednote img{border-radius:50%;flex:none}
-.channels .rednote span{font-size:14px;color:var(--blue)}
+.channels :is(.rednote,.instagram) span{font-size:14px;color:var(--blue)}
 .wechat small{display:block;color:var(--muted);font-size:13px;font-weight:400}
-@media(max-width:730px){.channels .wechat,.channels .rednote{flex-direction:column;align-items:flex-start;gap:5px;padding:12px;font-size:14px}}
+@media(max-width:730px){.channels .wechat,.channels :is(.rednote,.instagram){flex-direction:column;align-items:flex-start;gap:5px;padding:12px;font-size:14px}}
 .channels .pending{padding:16px 21px;background:#f8fafc;font-size:15px}
 footer.wrap{border-top:1px solid var(--line);margin-top:58px;padding:26px 0;color:var(--muted);font-size:14px;gap:14px;flex-wrap:wrap}
 @media(max-width:1000px){
