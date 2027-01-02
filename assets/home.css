@@ -46,10 +46,28 @@ small{display:block;font-weight:400;color:var(--muted);font-size:14px}
 .pending small{font-size:14px;color:#637084}
 .channels{grid-template-columns:repeat(4,1fr)}
 .channels>*{font-weight:bold;gap:15px}
-.channels .youtube{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;padding:14px 20px}
-.yt-brand,.youtube a{display:flex;align-items:center;gap:12px;padding:10px 16px}
-.youtube a{border-left:1px solid var(--line);color:var(--blue);font-size:15px;font-weight:500}
-.youtube a:hover{background:#edf4ff;text-decoration:underline}
+.channels .youtube{
+  grid-column:1/-1;display:grid;grid-template-columns:clamp(180px,23%,260px) repeat(2,minmax(0,1fr));
+  gap:16px;padding:20px;border-color:#f2dedd;
+  background:radial-gradient(circle at 5% 140%,#ffdcd9 0 13%,transparent 13.2%),
+    radial-gradient(circle at 5% 140%,#ffe8e6 0 20%,transparent 20.2%),
+    linear-gradient(105deg,#fff1ef,#fff9f8 65%,#fff2ef);
+}
+.yt-brand,.youtube a{display:flex;align-items:center}
+.yt-brand{justify-content:center;gap:9px;font:bold 27px/1 Arial,sans-serif;letter-spacing:-1.6px;color:#17171a}
+.yt-brand svg{width:39px;height:auto}
+.youtube a{gap:14px;padding:17px 20px;border:1px solid #f1e5e3;border-radius:15px;background:white;box-shadow:0 3px 9px #66251e09;font-size:18px;line-height:1.35}
+.youtube img{flex:none;border-radius:50%;box-shadow:0 0 0 3px white,0 0 0 4px #ece5e5}
+.youtube small{margin-top:3px;overflow-wrap:anywhere}
+.youtube a svg{margin-left:auto;flex:none;box-sizing:content-box;padding:8px;border-radius:50%;background:#fff1ef;color:#cd2424}
+.youtube a:is(:hover,:focus-visible){border-color:#ffaba6;box-shadow:0 5px 16px #9b222216;color:#b51717}
+.youtube a:is(:hover,:focus-visible) svg{background:#df1717;color:white}
+@media(max-width:1000px){
+  .channels .youtube{grid-template-columns:repeat(2,minmax(0,1fr));padding:16px}
+  .yt-brand{grid-column:1/-1;font-size:23px}
+  .yt-brand svg{width:33px}
+  .youtube a{padding:14px;gap:12px}
+}
 .channels .wechat,.channels :is(.rednote,.instagram,.tiktok){grid-column:auto;gap:10px;padding:10px 14px;background:#f8fafc;font-size:15px}
 .wechat img,.rednote img{border-radius:8px;flex:none}
 .channels :is(.rednote,.instagram,.tiktok) span{font-size:14px;color:var(--blue)}
@@ -77,9 +95,12 @@ h2{font-size:21px}
 .grid,.channels{gap:12px}
 .grid>a,.channels>*,.contact{padding:19px}
 .contact{gap:11px}
-.channels .youtube{grid-template-columns:1fr;padding:8px 14px}
-.yt-brand,.youtube a{padding:12px 2px}
-.youtube a{border-left:none;border-top:1px solid var(--line)}
+.channels .youtube{grid-template-columns:minmax(0,1fr);padding:12px;gap:10px}
+.yt-brand{padding:6px 0}
+.youtube a{padding:12px;gap:10px;font-size:16px}
+.youtube img{width:44px;height:44px}
+.youtube small{font-size:13px}
+.youtube a svg{padding:5px;width:16px;height:16px}
 .channels .pending{display:block;padding:13px}
 .app p{margin:11px 0 14px}
 footer.wrap{margin-top:35px;font-size:12px}
